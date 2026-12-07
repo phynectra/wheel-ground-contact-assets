@@ -1,0 +1,104 @@
+{
+  "schema_version": "phynectra-entity-distribution/1",
+  "distribution_id": "rotacaster-r2-1258-95-s10",
+  "version": "2026-12-07.1",
+  "published_product_id": null,
+  "entity": {
+    "manufacturer": "Rotacaster",
+    "name": "Rotacaster 125 mm omnidirectional wheel",
+    "model": "R2-1258-95/S10",
+    "class": "omnidirectional support wheel"
+  },
+  "physical_attributes": [
+    {
+      "name": "diameter",
+      "value": 125,
+      "unit": "mm"
+    },
+    {
+      "name": "width",
+      "value": 43,
+      "unit": "mm"
+    },
+    {
+      "name": "roller hardness",
+      "value": 95,
+      "unit": "Shore A",
+      "material": "polyurethane"
+    }
+  ],
+  "website": [
+    {
+      "kind": "evidence_json",
+      "url": "https://phynectra.com/api/v1/evidence/rotacaster-r2-1258-95-s10-concrete-rolling-p07"
+    },
+    {
+      "kind": "evidence_json",
+      "url": "https://phynectra.com/api/v1/evidence/rotacaster-r2-1258-95-s10-anodized-aluminum-rolling-p07"
+    }
+  ],
+  "conditions": {
+    "setup": "single wheel bench",
+    "speed_mm_s": 1.67,
+    "temperature_degC": 22,
+    "sampling_Hz": 100,
+    "headings_deg": [
+      0,
+      30,
+      45,
+      60,
+      90
+    ],
+    "loads_in_tables_N": [
+      117.8,
+      215.8
+    ],
+    "loads_in_method_N": [
+      117.7,
+      215.8
+    ],
+    "counterparts": [
+      {
+        "name": "industrial concrete",
+        "roughness_Ra_um": null
+      },
+      {
+        "name": "anodized aluminum",
+        "roughness_Ra_um": 0.32
+      }
+    ]
+  },
+  "assets": [
+    {
+      "kind": "published_statistics",
+      "path": "data/rolling_resistance_summary.csv",
+      "source": "https://doi.org/10.3390/s25165026",
+      "source_tables": [
+        2,
+        3
+      ],
+      "rows": 20,
+      "license": "CC BY 4.0",
+      "sha256": "355aecfead86b2db1f6d9a486a89915ce61aa8e014a2cb1e36a90dd9ab6b85a6"
+    },
+    {
+      "kind": "original_distribution",
+      "url": "https://phynectra.com/downloads/rotacaster-r2-1258-95-rolling-summary-p07.zip",
+      "sha256": "90cb6c7f459d956c9708329abf651016bda856ef5b675585acc7e3e3d7089463",
+      "file_rights": "See embedded LICENSES.md"
+    }
+  ],
+  "gaps": [
+    "raw time series",
+    "concrete surface roughness",
+    "synchronized traction and slip",
+    "industrial operating speeds"
+  ],
+  "related_entities": [],
+  "contact": "contact@phynectra.com",
+  "distribution_terms": {
+    "documentation_and_metadata": "CC BY 4.0 for original Phynectra material in this entity directory",
+    "attribution": "Phynectra Robotics",
+    "scope": "See LICENSES.md for the included files and original third-party terms."
+  }
+}

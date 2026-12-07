@@ -1,0 +1,21 @@
+surface,source_table,source_row,heading_deg,table_load_N,force_min_N,force_mean_N,force_max_N,force_sd_N
+industrial-concrete,Table 2,1,0,117.8,-4.742,1.040,6.507,1.597
+industrial-concrete,Table 2,2,30,117.8,-2.036,3.838,10.337,1.763
+industrial-concrete,Table 2,3,45,117.8,-2.630,4.761,9.784,1.675
+industrial-concrete,Table 2,4,60,117.8,-1.159,5.289,13.627,2.300
+industrial-concrete,Table 2,5,90,117.8,-1.667,5.194,12.819,2.013
+industrial-concrete,Table 2,6,0,215.8,-13.843,1.669,10.939,3.504
+industrial-concrete,Table 2,7,30,215.8,-4.999,6.855,17.060,3.737
+industrial-concrete,Table 2,8,45,215.8,-0.672,9.602,20.333,3.362
+industrial-concrete,Table 2,9,60,215.8,-1.256,10.339,20.612,3.184
+industrial-concrete,Table 2,10,90,215.8,-4.153,10.249,20.779,3.324
+anodized-aluminum,Table 3,1,0,117.8,-6.029,1.083,5.414,1.390
+anodized-aluminum,Table 3,2,30,117.8,-1.921,3.165,8.418,1.532
+anodized-aluminum,Table 3,3,45,117.8,-2.630,4.479,10.375,1.613
+anodized-aluminum,Table 3,4,60,117.8,-0.428,5.398,11.907,1.734
+anodized-aluminum,Table 3,5,90,117.8,-1.601,4.699,12.191,1.592
+anodized-aluminum,Table 3,6,0,215.8,-10.179,2.066,10.980,3.177
+anodized-aluminum,Table 3,7,30,215.8,-2.171,6.686,17.168,3.299
+anodized-aluminum,Table 3,8,45,215.8,-0.537,8.939,17.848,3.009
+anodized-aluminum,Table 3,9,60,215.8,-0.244,10.106,20.289,2.642
+anodized-aluminum,Table 3,10,90,215.8,-1.601,8.596,21.548,2.962

@@ -23,3 +23,7 @@ Nemec, Versano, Simak, Gregor, Savin, Kekelak and Klein (2025), Wheel-Mounted In
 Original Rotacaster article table data and WMID v7 data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The two ZIPs retain the original publications, author credit and file-by-file licensing. Phynectra's named documentation and reader scripts use [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) as indicated inside each ZIP. See the [license index](LICENSES.md).
 
 [Phynectra Robotics website](https://robotasset.qinhuanfireflyhk.chatgpt.site/en) · [contact@phynectra.com](mailto:contact@phynectra.com)
+
+## Entity knowledge
+
+[Rotacaster R2-1258-95/S10 entity record](entities/mechanical/rotacaster-r2-1258-95-s10/README.md). Open the exact wheel's 20-row rolling-resistance CSV and documented test conditions.
